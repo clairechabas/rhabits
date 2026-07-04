@@ -1,0 +1,24 @@
+{
+  "name": "@rhabits/typescript-config",
+  "version": "1.0.0",
+  "description": "Shared TypeScript configuration for the monorepo.",
+  "private": true,
+  "files": [
+    "*.json"
+  ],
+  "scripts": {
+    "check-types": "echo \"(skip typescript-config)\"",
+    "format": "prettier -w .",
+    "format:check": "prettier --check .",
+    "lint": "echo \"(skip typescript-config)\"",
+    "lint:check": "echo \"(skip typescript-config)\""
+  },
+  "keywords": [
+    "typescript",
+    "config",
+    "shared",
+    "monorepo"
+  ],
+  "author": "clairechabas",
+  "license": "MIT"
+}

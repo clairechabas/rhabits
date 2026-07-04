@@ -1,0 +1,43 @@
+{
+  "name": "rhabits",
+  "version": "1.0.0",
+  "description": "The only habits tracker with rabbits.",
+  "private": true,
+  "scripts": {
+    "dev": "turbo run dev --parallel --continue",
+    "check-types": "turbo run check-types",
+    "format": "turbo run format --continue",
+    "format:root": "prettier -w .",
+    "format:check": "turbo run format:check --continue",
+    "lint": "turbo run lint --continue",
+    "lint:root": "eslint . --fix",
+    "lint:check": "turbo run lint:check --continue",
+    "test:unit": "turbo run test --continue",
+    "test:e2e": "node scripts/run-tests-e2e.mjs",
+    "tests": "pnpm run test:unit && pnpm run test:e2e"
+  },
+  "keywords": [
+    "starter",
+    "monorepo",
+    "turbo",
+    "typescript",
+    "react",
+    "node",
+    "foundation"
+  ],
+  "author": "clairechabas",
+  "license": "MIT",
+  "packageManager": "pnpm@11.10.0",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^26.1.0",
+    "eslint": "^10.6.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.3",
+    "prettier": "^3.9.4",
+    "turbo": "^2.10.3",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.62.1"
+  }
+}

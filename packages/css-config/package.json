@@ -1,0 +1,24 @@
+{
+  "name": "@rhabits/css-config",
+  "version": "1.0.0",
+  "description": "Shared CSS configuration and theme for the design system and the frontend.",
+  "private": true,
+  "exports": {
+    "./styles.css": "./styles.css"
+  },
+  "scripts": {
+    "check-types": "echo \"(skip css-config)\"",
+    "format": "prettier -w .",
+    "format:check": "prettier --check .",
+    "lint": "echo \"(skip css-config)\"",
+    "lint:check": "echo \"(skip css-config)\""
+  },
+  "keywords": [
+    "css",
+    "config",
+    "shared",
+    "monorepo"
+  ],
+  "author": "clairechabas",
+  "license": "MIT"
+}

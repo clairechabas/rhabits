@@ -1,0 +1,47 @@
+{
+  "name": "@rhabits/web",
+  "version": "1.0.0",
+  "description": "The web frontend application",
+  "main": "index.tsx",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --clearScreen false",
+    "build": "vite build",
+    "preview": "vite preview",
+    "check-types": "tsc -p tsconfig.json --noEmit",
+    "format": "prettier -w .",
+    "format:check": "prettier --check .",
+    "lint": "eslint . --fix",
+    "lint:check": "eslint ."
+  },
+  "keywords": [
+    "web",
+    "frontend",
+    "vite",
+    "react"
+  ],
+  "author": "clairechabas",
+  "license": "MIT",
+  "devDependencies": {
+    "@rhabits/eslint-config": "workspace:*",
+    "@rhabits/typescript-config": "workspace:*",
+    "@tailwindcss/vite": "^4.1.18",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.1.2",
+    "tailwindcss": "^4.1.18",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.0"
+  },
+  "dependencies": {
+    "@rhabits/api-client": "workspace:*",
+    "@rhabits/css-config": "workspace:*",
+    "@rhabits/typescript-utils": "workspace:*",
+    "@rhabits/ui": "workspace:*",
+    "@tanstack/react-query": "^5.90.16",
+    "picocolors": "^1.1.1",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "react-router-dom": "^7.11.0"
+  }
+}

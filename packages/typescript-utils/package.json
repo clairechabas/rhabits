@@ -1,0 +1,25 @@
+{
+  "name": "@rhabits/typescript-utils",
+  "version": "1.0.0",
+  "description": "Shared Typescript helpers and utilities.",
+  "main": "./src/index.ts",
+  "private": true,
+  "scripts": {
+    "check-types": "tsc -p tsconfig.json --noEmit",
+    "format": "prettier -w .",
+    "format:check": "prettier --check .",
+    "lint": "eslint . --fix",
+    "lint:check": "eslint ."
+  },
+  "keywords": [
+    "typescript",
+    "utils",
+    "helpers"
+  ],
+  "author": "clairechabas",
+  "license": "MIT",
+  "devDependencies": {
+    "@rhabits/eslint-config": "workspace:*",
+    "@rhabits/typescript-config": "workspace:*"
+  }
+}

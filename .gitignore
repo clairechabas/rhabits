@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Build caches and outputs
+.turbo/
+**/.turbo/
+dist/
+build/
+coverage/
+
+# TypeScript build metadata
+*.tsbuildinfo
+
+# Test artifacts
+playwright-report/
+test-results/
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# OS/editor files
+.DS_Store
+.idea/

@@ -1,0 +1,9 @@
+{
+  "extends": "@rhabits/typescript-config/node.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "types": ["node"]
+  },
+  "include": ["src/**/*.ts", "*.ts"],
+  "exclude": ["node_modules", "dist", "build", "coverage"]
+}

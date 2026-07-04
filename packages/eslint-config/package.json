@@ -1,0 +1,22 @@
+{
+  "name": "@rhabits/eslint-config",
+  "version": "1.0.0",
+  "description": "Shared ESLint configuration for the monorepo.",
+  "main": "index.mjs",
+  "private": true,
+  "scripts": {
+    "check-types": "echo \"(skip eslint-config)\"",
+    "format": "prettier -w .",
+    "format:check": "prettier --check .",
+    "lint": "eslint . --fix",
+    "lint:check": "eslint ."
+  },
+  "keywords": [
+    "eslint",
+    "config",
+    "shared",
+    "monorepo"
+  ],
+  "author": "clairechabas",
+  "license": "MIT"
+}
